@@ -57,6 +57,7 @@ A list of recommended third party plugins for Unreal Engine.
 | [Cog](https://github.com/arnaud-jamin/Cog)                            | A set of debug tools for Unreal Engine built on top of Dear ImGui                               | Open   |       |
 | [Property Watcher](https://github.com/guitarfreak/PropertyWatcher) | A runtime variable watch window for Unreal Engine using ImGui.                                  | Open   |       |
 | [Subsystem Browser](https://github.com/aquanox/SubsystemBrowserPlugin)   | Provides a dedicated Subsystem Browser panel to display active subsystems with property editor. | Open   |       |
+| [UMG Outliner](https://github.com/ichenpipi/UMGOutliner) | Editor plugin for inspecting and debugging live UMG widgets in PIE: widget tree, viewport picking, live property editing, and Sequencer animation preview. | Open | UE 5.5+, also on [Fab](https://www.fab.com/listings/7ce8734e-c8f7-47f5-b577-426730fee002) |
 
 ## UI
 | Name                                                             | Description                                                                                                                                                                                                                                      | Source | Notes |
